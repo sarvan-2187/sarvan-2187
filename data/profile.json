@@ -1,9 +1,9 @@
 {
   "login": "sarvan-2187",
   "followers": 29,
-  "mergedPRs": 92,
+  "mergedPRs": 93,
   "contributions": {
-    "total": 2541,
+    "total": 2544,
     "days": [
       [
         "2025-11-30",
@@ -1463,7 +1463,7 @@
       ],
       [
         "2026-11-29",
-        3
+        6
       ]
     ]
   },
@@ -1477,26 +1477,10 @@
         "color": "#f1e05a"
       },
       "stars": 0,
-      "pushedAt": "2026-11-29T07:16:49Z",
+      "pushedAt": "2026-11-29T07:17:06Z",
       "topics": [
         "config",
         "github-config"
-      ]
-    },
-    {
-      "name": "ipl-auction-simulator",
-      "url": "https://github.com/sarvan-2187/ipl-auction-simulator",
-      "description": "IPL Auction Simulation Game, Built using Claude",
-      "language": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "stars": 0,
-      "pushedAt": "2026-11-27T01:36:08Z",
-      "topics": [
-        "auction-website",
-        "ipl",
-        "simulation"
       ]
     },
     {
