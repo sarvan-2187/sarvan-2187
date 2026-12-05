@@ -2,7 +2,7 @@
 
 <a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" alt="Sarvan Kumar. I build web platforms, security tools for AI agents, and edge ML. CSE @ Amrita Chennai. 29 followers, 99 merged PRs." width="100%"></picture></a>
 
-<a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" alt="Contribution heatmap: 2,539 contributions in the last year." width="100%"></picture></a>
+<a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" alt="Contribution heatmap: 2,547 contributions in the last year." width="100%"></picture></a>
 
 <p align="center">
 <a href="https://github.com/sarvan-2187?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-build-light.svg"><img src="assets/card-build-dark.svg" alt="Build: 33 stars across 49 repos. Most starred: Bookmrk" width="32.6%"></picture></a>
@@ -23,7 +23,7 @@
 <p align="center">
 <a href="https://codeforces.com/profile/sarvan_2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-codeforces-light.svg"><img src="assets/profile-codeforces-dark.svg" alt="Codeforces: 843 rating. Newbie · max 843" width="32.6%"></picture></a>
 <a href="https://huggingface.co/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hugging-face-light.svg"><img src="assets/profile-hugging-face-dark.svg" alt="Hugging Face: 1 model. Models, spaces and datasets" width="32.6%"></picture></a>
-<a href="https://www.kaggle.com/sarvan2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-kaggle-light.svg"><img src="assets/profile-kaggle-dark.svg" alt="Kaggle: 10 notebooks. 1 competition" width="32.6%"></picture></a>
+<a href="https://www.kaggle.com/sarvan2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-kaggle-light.svg"><img src="assets/profile-kaggle-dark.svg" alt="Kaggle: 10 notebooks. 2 competitions" width="32.6%"></picture></a>
 </p>
 
 <p align="center"><a href="https://linkedin.com/in/nagarampalli-sarvan-kumar">LinkedIn</a> · <a href="mailto:sarvankumarnagarampalli478@gmail.com">Email</a> · <a href="https://codeforces.com/profile/sarvan_2187">Codeforces</a> · <a href="https://www.kaggle.com/sarvan2187">Kaggle</a> · <a href="https://huggingface.co/sarvan-2187">Hugging Face</a></p>
