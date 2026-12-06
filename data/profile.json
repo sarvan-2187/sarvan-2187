@@ -1,9 +1,9 @@
 {
   "login": "sarvan-2187",
   "followers": 29,
-  "mergedPRs": 100,
+  "mergedPRs": 101,
   "contributions": {
-    "total": 2549,
+    "total": 2562,
     "days": [
       [
         "2025-12-07",
@@ -1463,11 +1463,35 @@
       ],
       [
         "2026-12-06",
-        2
+        15
       ]
     ]
   },
   "repos": [
+    {
+      "name": "homingo-llm-app",
+      "url": "https://github.com/sarvan-2187/homingo-llm-app",
+      "description": null,
+      "language": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "stars": 3,
+      "pushedAt": "2026-12-06T14:23:55Z",
+      "topics": []
+    },
+    {
+      "name": "bolo-farmer-org-demo",
+      "url": "https://github.com/sarvan-2187/bolo-farmer-org-demo",
+      "description": "This is a demo wesbite for bolo (farmer example)",
+      "language": {
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      "stars": 0,
+      "pushedAt": "2026-12-06T06:30:48Z",
+      "topics": []
+    },
     {
       "name": "sarvan-2187",
       "url": "https://github.com/sarvan-2187/sarvan-2187",
@@ -1477,7 +1501,7 @@
         "color": "#f1e05a"
       },
       "stars": 0,
-      "pushedAt": "2026-12-05T19:56:59Z",
+      "pushedAt": "2026-12-06T06:06:55Z",
       "topics": [
         "config",
         "github-config"
@@ -1508,7 +1532,7 @@
         "name": "CSS",
         "color": "#663399"
       },
-      "stars": 0,
+      "stars": 1,
       "pushedAt": "2026-12-02T05:36:09Z",
       "topics": []
     },
