@@ -1,18 +1,10 @@
 {
   "login": "sarvan-2187",
   "followers": 29,
-  "mergedPRs": 100,
+  "mergedPRs": 104,
   "contributions": {
-    "total": 2555,
+    "total": 2562,
     "days": [
-      [
-        "2025-12-12",
-        0
-      ],
-      [
-        "2025-12-13",
-        0
-      ],
       [
         "2025-12-14",
         12
@@ -27,7 +19,7 @@
       ],
       [
         "2025-12-17",
-        1
+        0
       ],
       [
         "2025-12-18",
@@ -1467,6 +1459,10 @@
       ],
       [
         "2026-12-12",
+        8
+      ],
+      [
+        "2026-12-13",
         0
       ]
     ]
@@ -1481,7 +1477,7 @@
         "color": "#f1e05a"
       },
       "stars": 0,
-      "pushedAt": "2026-12-11T05:25:11Z",
+      "pushedAt": "2026-12-12T05:16:20Z",
       "topics": [
         "config",
         "github-config"
@@ -2204,8 +2200,8 @@
     "Codeforces": {
       "handle": "sarvan_2187",
       "url": "https://codeforces.com/profile/sarvan_2187",
-      "rating": 843,
-      "maxRating": 843,
+      "rating": 897,
+      "maxRating": 897,
       "rank": "newbie",
       "solved": 50
     },
