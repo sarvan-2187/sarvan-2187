@@ -1,14 +1,10 @@
 {
   "login": "sarvan-2187",
   "followers": 29,
-  "mergedPRs": 104,
+  "mergedPRs": 95,
   "contributions": {
-    "total": 2562,
+    "total": 2551,
     "days": [
-      [
-        "2025-12-14",
-        12
-      ],
       [
         "2025-12-15",
         0
@@ -19,7 +15,7 @@
       ],
       [
         "2025-12-17",
-        0
+        1
       ],
       [
         "2025-12-18",
@@ -931,7 +927,7 @@
       ],
       [
         "2026-08-02",
-        7
+        6
       ],
       [
         "2026-08-03",
@@ -1459,7 +1455,7 @@
       ],
       [
         "2026-12-12",
-        8
+        7
       ],
       [
         "2026-12-13",
@@ -1467,11 +1463,27 @@
       ],
       [
         "2026-12-14",
+        2
+      ],
+      [
+        "2026-12-15",
         0
       ]
     ]
   },
   "repos": [
+    {
+      "name": "DraftRoom",
+      "url": "https://github.com/sarvan-2187/DraftRoom",
+      "description": null,
+      "language": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "stars": 0,
+      "pushedAt": "2026-12-14T11:23:43Z",
+      "topics": []
+    },
     {
       "name": "sarvan-2187",
       "url": "https://github.com/sarvan-2187/sarvan-2187",
@@ -1481,7 +1493,7 @@
         "color": "#f1e05a"
       },
       "stars": 0,
-      "pushedAt": "2026-12-13T03:59:06Z",
+      "pushedAt": "2026-12-14T03:23:26Z",
       "topics": [
         "config",
         "github-config"
