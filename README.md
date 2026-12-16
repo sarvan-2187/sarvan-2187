@@ -2,10 +2,10 @@
 
 <a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" alt="Sarvan Kumar. I build web platforms, security tools for AI agents, and edge ML. CSE @ Amrita Chennai. 29 followers, 95 merged PRs." width="100%"></picture></a>
 
-<a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" alt="Contribution heatmap: 2,551 contributions in the last year." width="100%"></picture></a>
+<a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" alt="Contribution heatmap: 2,575 contributions in the last year." width="100%"></picture></a>
 
 <p align="center">
-<a href="https://github.com/sarvan-2187?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-build-light.svg"><img src="assets/card-build-dark.svg" alt="Build: 37 stars across 52 repos. Most starred: Bookmrk" width="32.6%"></picture></a>
+<a href="https://github.com/sarvan-2187?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-build-light.svg"><img src="assets/card-build-dark.svg" alt="Build: 38 stars across 52 repos. Most starred: Bookmrk" width="32.6%"></picture></a>
 <a href="https://github.com/sarvan-2187?tab=repositories&q=topic:hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-win-light.svg"><img src="assets/card-win-dark.svg" alt="Win: 8 hackathon builds. The solution for Payments 4.0 - PRISM (Payment Risk &amp; Intent Security Model) built at &quot;Project KERBEROS&quot; hackathonThe mobile app for Payments 4.0 - PRISM…" width="32.6%"></picture></a>
 <a href="https://github.com/sarvan-2187/brisc-deployment"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-research-light.svg"><img src="assets/card-research-dark.svg" alt="Research: BRISC-Dep. Adaptive brain-tumor MRI analysis on Raspberry Pi and Jetson" width="32.6%"></picture></a>
 </p>
@@ -22,7 +22,7 @@
 
 <p align="center">
 <a href="https://codeforces.com/profile/sarvan_2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-codeforces-light.svg"><img src="assets/profile-codeforces-dark.svg" alt="Codeforces: 897 rating. Newbie · max 897" width="32.6%"></picture></a>
-<a href="https://huggingface.co/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hugging-face-light.svg"><img src="assets/profile-hugging-face-dark.svg" alt="Hugging Face: 1 model. Models, spaces and datasets" width="32.6%"></picture></a>
+<a href="https://huggingface.co/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-hugging-face-light.svg"><img src="assets/profile-hugging-face-dark.svg" alt="Hugging Face: 2 models. Models, spaces and datasets" width="32.6%"></picture></a>
 <a href="https://www.kaggle.com/sarvan2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-kaggle-light.svg"><img src="assets/profile-kaggle-dark.svg" alt="Kaggle: 10 notebooks. 2 competitions" width="32.6%"></picture></a>
 </p>
 
