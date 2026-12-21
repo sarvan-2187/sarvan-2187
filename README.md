@@ -13,7 +13,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-title-dark.svg"><img src="assets/coding-title-light.svg" alt="What I’m coding" width="100%"></picture>
 
 <p align="center">
-<a href="https://github.com/sarvan-2187/Dhamani"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-light.svg"><img src="assets/repo-1-dark.svg" alt="Dhamani: Dhamani finds blood donors near the hospital, on WhatsApp. Live request page, verified donations with certificates, coordinator console. No app to install." width="32.6%"></picture></a>
+<a href="https://github.com/sarvan-2187/airlab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-light.svg"><img src="assets/repo-1-dark.svg" alt="Airlab: Offline physics application for class 11 and 12 Students" width="32.6%"></picture></a>
 <a href="https://github.com/sarvan-2187/Bookmrk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-light.svg"><img src="assets/repo-2-dark.svg" alt="Bookmrk: Bookmrk is a lightweight, open-source bookmark manager built with React, TypeScript, Vite and Tailwind CSS. It is designed as a modern local-first bookmark manager with q…" width="32.6%"></picture></a>
 <a href="https://github.com/sarvan-2187/dog-food"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-light.svg"><img src="assets/repo-3-dark.svg" alt="HackFlow: HackFlow by Hackathon Raptors is a self-hosted platform that runs a hackathon from start to finish. It covers registration, teams, project submissions, eligibility check…" width="32.6%"></picture></a>
 </p>
