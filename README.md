@@ -2,7 +2,7 @@
 
 <a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" alt="Sarvan Kumar. I build web platforms, security tools for AI agents, and edge ML. CSE @ Amrita Chennai. 30 followers, 109 merged PRs." width="100%"></picture></a>
 
-<a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" alt="Contribution heatmap: 2,775 contributions in the last year." width="100%"></picture></a>
+<a href="https://github.com/sarvan-2187"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-light.svg"><img src="assets/heatmap-dark.svg" alt="Contribution heatmap: 2,777 contributions in the last year." width="100%"></picture></a>
 
 <p align="center">
 <a href="https://github.com/sarvan-2187?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-build-light.svg"><img src="assets/card-build-dark.svg" alt="Build: 38 stars across 53 repos. Most starred: Bookmrk" width="32.6%"></picture></a>
@@ -13,7 +13,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/coding-title-dark.svg"><img src="assets/coding-title-light.svg" alt="What I’m coding" width="100%"></picture>
 
 <p align="center">
-<a href="https://github.com/sarvan-2187/airlab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-light.svg"><img src="assets/repo-1-dark.svg" alt="Airlab: Offline physics application for class 11 and 12 Students" width="32.6%"></picture></a>
+<a href="https://github.com/sarvan-2187/airlab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-1-light.svg"><img src="assets/repo-1-dark.svg" alt="AirLab: An offline physics lab instructor for Class 11 and 12. It finds your mistake, corrects the result and runs a viva in five Indian languages. No server, on-device AI." width="32.6%"></picture></a>
 <a href="https://github.com/sarvan-2187/Bookmrk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-2-light.svg"><img src="assets/repo-2-dark.svg" alt="Bookmrk: Bookmrk is a lightweight, open-source bookmark manager built with React, TypeScript, Vite and Tailwind CSS. It is designed as a modern local-first bookmark manager with q…" width="32.6%"></picture></a>
 <a href="https://github.com/sarvan-2187/dog-food"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-3-light.svg"><img src="assets/repo-3-dark.svg" alt="HackFlow: HackFlow by Hackathon Raptors is a self-hosted platform that runs a hackathon from start to finish. It covers registration, teams, project submissions, eligibility check…" width="32.6%"></picture></a>
 </p>
